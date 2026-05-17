@@ -1,0 +1,74 @@
+.ledger {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  width: 260px;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid rgba(255, 220, 120, 0.25);
+  border-bottom-right-radius: 8px;
+  background: rgba(12, 10, 8, 0.88);
+  backdrop-filter: blur(6px);
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.45);
+  color: #f5ecd8;
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.ledger__title {
+  padding: 0.875rem 1rem 0.65rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 220, 120, 0.75);
+  border-bottom: 1px solid rgba(255, 220, 120, 0.12);
+}
+
+.ledger__empty {
+  padding: 1rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.ledger__list {
+  flex: 1;
+  list-style: none;
+  overflow-y: auto;
+}
+
+.ledger__item {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.ledger__item:last-child {
+  border-bottom: none;
+}
+
+.ledger__name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ledger__duration {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #ffe08a;
+  font-variant-numeric: tabular-nums;
+}
+
+.ledger__end {
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: rgba(184, 240, 168, 0.85);
+}
