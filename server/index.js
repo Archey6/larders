@@ -53,6 +53,7 @@ function validateTimer(t) {
 }
 
 const app = express()
+app.set('trust proxy', 1)
 app.use(express.json({ limit: '256kb' }))
 
 app.get('/api/timers', async (_req, res) => {
