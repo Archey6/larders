@@ -31,7 +31,8 @@
 }
 
 .timer-tooltip__toggle,
-.timer-tooltip__close {
+.timer-tooltip__close,
+.timer-tooltip__refresh {
   flex-shrink: 0;
   width: 1.5rem;
   height: 1.5rem;
@@ -45,14 +46,23 @@
 }
 
 .timer-tooltip__toggle:hover,
-.timer-tooltip__close:hover {
+.timer-tooltip__close:hover,
+.timer-tooltip__refresh:hover {
   background: rgba(255, 255, 255, 0.1);
   color: #fff;
 }
 
+.timer-tooltip__refresh {
+  margin-left: auto;
+  font-size: 1rem;
+}
+
+.timer-tooltip__refresh:hover {
+  color: #ffe08a;
+}
+
 .timer-tooltip__close {
   font-size: 1.15rem;
-  margin-left: auto;
 }
 
 .timer-tooltip__header-title {

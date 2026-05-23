@@ -73,6 +73,11 @@ export default function TimerTooltip({
     e.stopPropagation()
   }
 
+  function handleReset(e) {
+    e.stopPropagation()
+    onDurationChange('03D00H00M')
+  }
+
   function renderCountdown(className = 'timer-tooltip__countdown') {
     if (isReady) {
       return <span className={`${className} ${className}--ready`}>Ready!</span>
@@ -122,6 +127,15 @@ export default function TimerTooltip({
         ) : (
           <span className="timer-tooltip__header-title">{headerTitle}</span>
         )}
+        <button
+          type="button"
+          className="timer-tooltip__refresh"
+          onClick={handleReset}
+          aria-label="Reset to 3 days"
+          title="Reset to 3d 0h 0m"
+        >
+          ↻
+        </button>
         <button
           type="button"
           className="timer-tooltip__close"
